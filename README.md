@@ -96,3 +96,50 @@ Eligible Records:
 Kabir   80.0        78.0
  Zara   80.0        85.0
 Total Eligible Count: 4
+
+For Question 4:
+Sample 1: Standard Quarterly Sales
+
+Input:
+text
+4
+Q1 1250.50
+Q2 1800.00
+Q3 1625.75
+Q4 2100.25
+
+Output:
+text
+Total Sales: 6776.50
+Highest Sales Label: Q4 (2100.25)
+
+
+Sample 2: Tied Highest Sales Values
+
+Input:
+text
+4
+North 500
+South 850.5
+East 850.5
+West 400
+
+Output:
+text
+Total Sales: 2601.00
+Highest Sales Label: South (850.50)
+
+
+Sample 3: Including Zero Sales
+
+Input:
+text
+3
+Jan 0
+Feb 320.4
+Mar 150.6
+
+Output:
+text
+Total Sales: 471.00
+Highest Sales Label: Feb (320.40)
