@@ -26,3 +26,16 @@ Minimum: -10
 Mean: 4.00
 Elements at indices 1, 3, 5, ...: [ 0 -5]
 Array after adding 5: [-5  5 20  0 25]
+
+input
+
+2
+7 4
+
+Output
+
+Maximum: 7
+Minimum: 4
+Mean: 5.50
+Elements at indices 1, 3, 5, ...: [4]
+Array after adding 5: [12  9]
