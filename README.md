@@ -1,1 +1,28 @@
 # Python-Program-
+
+input 
+
+text
+6
+10 20 30 40 50 60
+
+output
+
+Maximum: 60
+Minimum: 10
+Mean: 35.00
+Elements at indices 1, 3, 5, ...: [20 40 60]
+Array after adding 5: [15 25 35 45 55 65]
+
+input
+
+5
+-10 0 15 -5 20
+
+output
+
+Maximum: 20
+Minimum: -10
+Mean: 4.00
+Elements at indices 1, 3, 5, ...: [ 0 -5]
+Array after adding 5: [-5  5 20  0 25]
